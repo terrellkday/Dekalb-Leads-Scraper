@@ -1,6 +1,6 @@
 # The clerk's website changed
 
-**When:** November 29, 2026 at 12:20 UTC
+**When:** November 30, 2026 at 12:21 UTC
 
 **What happened:** The search form was filled in but the site returned no results.
 

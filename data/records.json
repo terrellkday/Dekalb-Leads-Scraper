@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-11-29T07:23:07.331132-05:00",
+  "fetched_at": "2026-11-30T07:23:38.589517-05:00",
   "source": "DeKalb County GA Public Records",
   "date_range": {
-    "start": "2026-11-26",
-    "end": "2026-11-29"
+    "start": "2026-11-27",
+    "end": "2026-11-30"
   },
   "run_window": {
-    "start": "2026-11-26",
-    "end": "2026-11-29"
+    "start": "2026-11-27",
+    "end": "2026-11-30"
   },
   "archive_range": {
     "start": "2026-09-08",
@@ -27428,150 +27428,6 @@
       "first_seen": "2026-09-22"
     },
     {
-      "doc_num": "GPN-420-190505",
-      "doc_type": "Notice of Sale Under Power",
-      "filed": "2026-11-26",
-      "cat": "FC",
-      "cat_label": "Pre-Foreclosure",
-      "owner": "Doris J Nixon and Nathaniel C",
-      "grantee": "",
-      "amount": null,
-      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 420-190505 11/5,11/12,11/19,11/26NOTICE OF SALE UNDER POWER, DEKALB COUNTYPursuant to the Power of Sale contained in a Security Deed given by Doris J Nixon and Nathaniel C Gainer to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for Fay Servicing, LLC, its successors and assi ... click 'view' to open the full text.",
-      "parcel_id": "",
-      "prop_address": "",
-      "prop_city": "Decatur",
-      "prop_state": "GA",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "owner_occupied": null,
-      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
-      "source": "Georgia Public Notice (legal organ advertisement)",
-      "foreclosure_sale_date": "",
-      "notice_number": "420-190505",
-      "status": "active",
-      "match_confidence": 0.0,
-      "match_method": "none",
-      "last_verified": "2026-11-29",
-      "flags": [
-        "Pre-foreclosure",
-        "New this week"
-      ],
-      "score": 65,
-      "county": "DeKalb",
-      "first_seen": "2026-11-06"
-    },
-    {
-      "doc_num": "GPN-420-190900",
-      "doc_type": "Notice of Sale Under Power",
-      "filed": "2026-11-26",
-      "cat": "FC",
-      "cat_label": "Pre-Foreclosure",
-      "owner": "VERONICA M YAYAH and ISSACHAR I",
-      "grantee": "",
-      "amount": null,
-      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 420-190900 11/5,11/12,11/19,11/26NOTICE OF FORECLOSURE SALE UNDER POWER OF SALE NOTICE OF SALE UNDER POWER CONTAINED IN SECURITY DEED STATE OF GEORGIA, COUNTY OF DEKALBPursuant to a power of sale contained in a certain security deed executed by VERONICA M YAYAH and ISSACHAR I YAYAH, hereinafter refe ... click 'view' to open the full text.",
-      "parcel_id": "",
-      "prop_address": "",
-      "prop_city": "Decatur",
-      "prop_state": "GA",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "owner_occupied": null,
-      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
-      "source": "Georgia Public Notice (legal organ advertisement)",
-      "foreclosure_sale_date": "",
-      "notice_number": "420-190900",
-      "status": "active",
-      "match_confidence": 0.0,
-      "match_method": "none",
-      "last_verified": "2026-11-29",
-      "flags": [
-        "Pre-foreclosure",
-        "New this week"
-      ],
-      "score": 65,
-      "county": "DeKalb",
-      "first_seen": "2026-11-06"
-    },
-    {
-      "doc_num": "GPN-420-190880",
-      "doc_type": "Notice of Sale Under Power",
-      "filed": "2026-11-26",
-      "cat": "FC",
-      "cat_label": "Pre-Foreclosure",
-      "owner": "Kevin Gayle-White",
-      "grantee": "",
-      "amount": null,
-      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 420-190880 11/05,11/12,11/19,11/26NOTICE OF FORECLOSURE SALE UNDER POWERDEKALB COUNTY, GEORGIATHIS IS AN ATTEMPT TO COLLECT A DEBT. ANY INFORMATION OBTAINED WILL BE USED FOR THAT PURPOSE.Under and by virtue of the Power of Sale contained in a Security Deed given by Kevin Gayle-White to Mortgage Elec ... click 'view' to open the full text.",
-      "parcel_id": "",
-      "prop_address": "",
-      "prop_city": "Decatur",
-      "prop_state": "GA",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "owner_occupied": null,
-      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
-      "source": "Georgia Public Notice (legal organ advertisement)",
-      "foreclosure_sale_date": "",
-      "notice_number": "420-190880",
-      "status": "active",
-      "match_confidence": 0.0,
-      "match_method": "none",
-      "last_verified": "2026-11-29",
-      "flags": [
-        "Pre-foreclosure",
-        "New this week"
-      ],
-      "score": 65,
-      "county": "DeKalb",
-      "first_seen": "2026-11-06"
-    },
-    {
-      "doc_num": "GPN-420-190878",
-      "doc_type": "Notice of Sale Under Power",
-      "filed": "2026-11-26",
-      "cat": "FC",
-      "cat_label": "Pre-Foreclosure",
-      "owner": "Hau Khan Kap and Go Do",
-      "grantee": "",
-      "amount": null,
-      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 420-190878 11/5,11/12,11/19,11/26NOTICE OF FORECLOSURE SALE UNDER POWERDEKALB COUNTY GEORGIATHIS IS AN ATTEMPT TO COLLECT A DEBT. ANY INFORMATION OBTAINED WILL BE USED FOR THAT PURPOSE. Under and by virtue of the Power of Sale contained in a Security Deed given by Hau Khan Kap and Go Do Cing to Mort ... click 'view' to open the full text.",
-      "parcel_id": "",
-      "prop_address": "",
-      "prop_city": "Decatur",
-      "prop_state": "GA",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "owner_occupied": null,
-      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
-      "source": "Georgia Public Notice (legal organ advertisement)",
-      "foreclosure_sale_date": "",
-      "notice_number": "420-190878",
-      "status": "active",
-      "match_confidence": 0.0,
-      "match_method": "none",
-      "last_verified": "2026-11-29",
-      "flags": [
-        "Pre-foreclosure",
-        "New this week"
-      ],
-      "score": 65,
-      "county": "DeKalb",
-      "first_seen": "2026-11-06"
-    },
-    {
       "doc_num": "2026117518",
       "doc_type": "TRUSTEE DEED",
       "filed": "2026-11-25",
@@ -31580,7 +31436,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31688,7 +31544,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -31725,7 +31581,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31869,7 +31725,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32014,7 +31870,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32050,7 +31906,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32158,7 +32014,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32302,7 +32158,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32338,7 +32194,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32518,7 +32374,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32554,7 +32410,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32845,7 +32701,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32881,7 +32737,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32918,7 +32774,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32991,7 +32847,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -33028,7 +32884,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33244,7 +33100,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33388,7 +33244,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -33425,7 +33281,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33497,7 +33353,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33641,7 +33497,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33859,7 +33715,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33967,7 +33823,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34003,7 +33859,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34148,7 +34004,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34184,7 +34040,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34328,7 +34184,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34546,7 +34402,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34654,7 +34510,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -51312,15 +51168,15 @@
       "first_seen": "2026-09-22"
     },
     {
-      "doc_num": "GPN-350-191166",
-      "doc_type": "Legal Notice (TAX)",
+      "doc_num": "GPN-420-190505",
+      "doc_type": "Notice of Sale Under Power",
       "filed": "2026-11-26",
-      "cat": "TAX",
-      "cat_label": "Tax Delinquent / Tax Sale",
-      "owner": "DAVISON DEVELOPMENT CORPORATION",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "Doris J Nixon and Nathaniel C",
       "grantee": "",
       "amount": null,
-      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 350-191166 11/12,11/19,11/26,12/3NOTICE OF FORECLOSURE OF RIGHT TO REDEEM[REF. O.C.G.A., Section 48-4-5 et seq.; 48-4-45 & 48-4-46]TO:DAVISON DEVELOPMENT CORPORATION, INC.CARL MAYCONSECO FINANCE SERVICING CORP.GREEN TREE SERVICING LLCCARRIAGE CLUSTER NEIGHBORHOOD ASSOCIATION, INC.DEKALB COUNTY, GEO ... click 'view' to open the full text.",
+      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 420-190505 11/5,11/12,11/19,11/26NOTICE OF SALE UNDER POWER, DEKALB COUNTYPursuant to the Power of Sale contained in a Security Deed given by Doris J Nixon and Nathaniel C Gainer to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for Fay Servicing, LLC, its successors and assi ... click 'view' to open the full text.",
       "parcel_id": "",
       "prop_address": "",
       "prop_city": "Decatur",
@@ -51334,30 +51190,28 @@
       "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
       "source": "Georgia Public Notice (legal organ advertisement)",
       "foreclosure_sale_date": "",
-      "notice_number": "350-191166",
+      "notice_number": "420-190505",
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
-        "Tax delinquent",
-        "LLC / corp owner",
-        "New this week"
+        "Pre-foreclosure"
       ],
       "score": 60,
       "county": "DeKalb",
-      "first_seen": "2026-11-13"
+      "first_seen": "2026-11-06"
     },
     {
-      "doc_num": "GPN-350-191457",
-      "doc_type": "Legal Notice (TAX)",
+      "doc_num": "GPN-420-190900",
+      "doc_type": "Notice of Sale Under Power",
       "filed": "2026-11-26",
-      "cat": "TAX",
-      "cat_label": "Tax Delinquent / Tax Sale",
-      "owner": "METROPOLITAN LAND DEVELOPMENT AND INV",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "VERONICA M YAYAH and ISSACHAR I",
       "grantee": "",
       "amount": null,
-      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 350-191457 11/26,12/3,12/10,12/10NOTICE OF SERVICE BY PUBLICATIONIN THE SUPERIOR COURT OF DEKALB COUNTY STATE OF GEORGIADEKALB COUNTY TAX COMMISSIONER,NICOLE M. GOLDEN, Petitioner,v.A TO Z MANAGEMENT LLC, et al., Respondents.CIVIL ACTION FILE NO. ++26CV7868++To: METROPOLITAN LAND DEVELOPMENT AND INV ... click 'view' to open the full text.",
+      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 420-190900 11/5,11/12,11/19,11/26NOTICE OF FORECLOSURE SALE UNDER POWER OF SALE NOTICE OF SALE UNDER POWER CONTAINED IN SECURITY DEED STATE OF GEORGIA, COUNTY OF DEKALBPursuant to a power of sale contained in a certain security deed executed by VERONICA M YAYAH and ISSACHAR I YAYAH, hereinafter refe ... click 'view' to open the full text.",
       "parcel_id": "",
       "prop_address": "",
       "prop_city": "Decatur",
@@ -51371,18 +51225,87 @@
       "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
       "source": "Georgia Public Notice (legal organ advertisement)",
       "foreclosure_sale_date": "",
-      "notice_number": "350-191457",
+      "notice_number": "420-190900",
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
-        "Tax delinquent",
-        "New this week"
+        "Pre-foreclosure"
       ],
       "score": 60,
       "county": "DeKalb",
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-11-06"
+    },
+    {
+      "doc_num": "GPN-420-190880",
+      "doc_type": "Notice of Sale Under Power",
+      "filed": "2026-11-26",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "Kevin Gayle-White",
+      "grantee": "",
+      "amount": null,
+      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 420-190880 11/05,11/12,11/19,11/26NOTICE OF FORECLOSURE SALE UNDER POWERDEKALB COUNTY, GEORGIATHIS IS AN ATTEMPT TO COLLECT A DEBT. ANY INFORMATION OBTAINED WILL BE USED FOR THAT PURPOSE.Under and by virtue of the Power of Sale contained in a Security Deed given by Kevin Gayle-White to Mortgage Elec ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "Decatur",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "notice_number": "420-190880",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-11-30",
+      "flags": [
+        "Pre-foreclosure"
+      ],
+      "score": 60,
+      "county": "DeKalb",
+      "first_seen": "2026-11-06"
+    },
+    {
+      "doc_num": "GPN-420-190878",
+      "doc_type": "Notice of Sale Under Power",
+      "filed": "2026-11-26",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "Hau Khan Kap and Go Do",
+      "grantee": "",
+      "amount": null,
+      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 420-190878 11/5,11/12,11/19,11/26NOTICE OF FORECLOSURE SALE UNDER POWERDEKALB COUNTY GEORGIATHIS IS AN ATTEMPT TO COLLECT A DEBT. ANY INFORMATION OBTAINED WILL BE USED FOR THAT PURPOSE. Under and by virtue of the Power of Sale contained in a Security Deed given by Hau Khan Kap and Go Do Cing to Mort ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "Decatur",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "notice_number": "420-190878",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-11-30",
+      "flags": [
+        "Pre-foreclosure"
+      ],
+      "score": 60,
+      "county": "DeKalb",
+      "first_seen": "2026-11-06"
     },
     {
       "doc_num": "2026117516",
@@ -52491,7 +52414,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-11-30",
       "flags": [
         "Tax delinquent"
       ],
@@ -84414,6 +84337,77 @@
       "score": 56,
       "county": "DeKalb",
       "first_seen": "2026-09-25"
+    },
+    {
+      "doc_num": "GPN-350-191166",
+      "doc_type": "Legal Notice (TAX)",
+      "filed": "2026-11-26",
+      "cat": "TAX",
+      "cat_label": "Tax Delinquent / Tax Sale",
+      "owner": "DAVISON DEVELOPMENT CORPORATION",
+      "grantee": "",
+      "amount": null,
+      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 350-191166 11/12,11/19,11/26,12/3NOTICE OF FORECLOSURE OF RIGHT TO REDEEM[REF. O.C.G.A., Section 48-4-5 et seq.; 48-4-45 & 48-4-46]TO:DAVISON DEVELOPMENT CORPORATION, INC.CARL MAYCONSECO FINANCE SERVICING CORP.GREEN TREE SERVICING LLCCARRIAGE CLUSTER NEIGHBORHOOD ASSOCIATION, INC.DEKALB COUNTY, GEO ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "Decatur",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "notice_number": "350-191166",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-11-30",
+      "flags": [
+        "Tax delinquent",
+        "LLC / corp owner"
+      ],
+      "score": 55,
+      "county": "DeKalb",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "doc_num": "GPN-350-191457",
+      "doc_type": "Legal Notice (TAX)",
+      "filed": "2026-11-26",
+      "cat": "TAX",
+      "cat_label": "Tax Delinquent / Tax Sale",
+      "owner": "METROPOLITAN LAND DEVELOPMENT AND INV",
+      "grantee": "",
+      "amount": null,
+      "legal": "The Champion Thursday, November 26, 2026 City: Decatur County: DeKalb 350-191457 11/26,12/3,12/10,12/10NOTICE OF SERVICE BY PUBLICATIONIN THE SUPERIOR COURT OF DEKALB COUNTY STATE OF GEORGIADEKALB COUNTY TAX COMMISSIONER,NICOLE M. GOLDEN, Petitioner,v.A TO Z MANAGEMENT LLC, et al., Respondents.CIVIL ACTION FILE NO. ++26CV7868++To: METROPOLITAN LAND DEVELOPMENT AND INV ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "Decatur",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "notice_number": "350-191457",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-11-30",
+      "flags": [
+        "Tax delinquent"
+      ],
+      "score": 55,
+      "county": "DeKalb",
+      "first_seen": "2026-11-26"
     },
     {
       "doc_num": "2026117511",
