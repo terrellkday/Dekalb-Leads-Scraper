@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-06T07:19:24.192202-05:00",
+  "fetched_at": "2026-12-07T07:17:51.680537-05:00",
   "source": "DeKalb County GA Public Records",
   "date_range": {
-    "start": "2026-12-03",
-    "end": "2026-12-06"
+    "start": "2026-12-04",
+    "end": "2026-12-07"
   },
   "run_window": {
-    "start": "2026-12-03",
-    "end": "2026-12-06"
+    "start": "2026-12-04",
+    "end": "2026-12-07"
   },
   "archive_range": {
     "start": "2026-09-08",
@@ -35,7 +35,7 @@
     },
     "landmarkweb": {
       "ok": true,
-      "count": 536,
+      "count": 93,
       "error": ""
     },
     "legal_notices": {
@@ -15948,7 +15948,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -27676,7 +27676,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Probate / estate",
         "New this week"
@@ -27712,7 +27712,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Probate / estate",
         "New this week"
@@ -27748,7 +27748,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Probate / estate",
         "New this week"
@@ -27784,7 +27784,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -27820,7 +27820,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -27856,7 +27856,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Probate / estate",
         "New this week"
@@ -52823,7 +52823,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Pre-foreclosure"
       ],
@@ -52858,7 +52858,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Pre-foreclosure"
       ],
@@ -52893,7 +52893,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Pre-foreclosure"
       ],
@@ -52928,7 +52928,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Pre-foreclosure"
       ],
@@ -54043,7 +54043,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax delinquent"
       ],
@@ -85994,7 +85994,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86030,7 +86030,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86066,7 +86066,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86102,7 +86102,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86138,7 +86138,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86174,7 +86174,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86210,7 +86210,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86246,7 +86246,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86282,7 +86282,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86318,7 +86318,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86354,7 +86354,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86390,7 +86390,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86426,7 +86426,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "LLC / corp owner",
@@ -86463,7 +86463,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86499,7 +86499,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax lien",
         "New this week"
@@ -86535,7 +86535,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Mechanic lien",
         "New this week"
@@ -86571,7 +86571,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Mechanic lien",
         "New this week"
@@ -86607,7 +86607,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Mechanic lien",
         "LLC / corp owner",
@@ -86644,7 +86644,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Mechanic lien",
         "New this week"
@@ -89394,7 +89394,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax delinquent",
         "LLC / corp owner"
@@ -89430,7 +89430,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Tax delinquent"
       ],
@@ -157158,7 +157158,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -157194,7 +157194,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -157230,7 +157230,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "LLC / corp owner",
@@ -157267,7 +157267,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -157303,7 +157303,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Judgment lien",
         "LLC / corp owner",
@@ -157340,7 +157340,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -157376,7 +157376,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -157412,7 +157412,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -157448,7 +157448,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -157484,7 +157484,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -157520,7 +157520,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -157556,7 +157556,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Judgment lien",
         "LLC / corp owner",
@@ -157593,7 +157593,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "LLC / corp owner",
@@ -157630,7 +157630,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "LLC / corp owner",
@@ -157667,7 +157667,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -157703,7 +157703,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -157739,7 +157739,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Mechanic lien",
         "LLC / corp owner",
@@ -157776,7 +157776,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Judgment lien",
         "LLC / corp owner",
@@ -274815,7 +274815,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -274851,7 +274851,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -274887,7 +274887,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -274923,7 +274923,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -274959,7 +274959,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -274995,7 +274995,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275031,7 +275031,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275067,7 +275067,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275103,7 +275103,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275139,7 +275139,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275175,7 +275175,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275211,7 +275211,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275247,7 +275247,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275283,7 +275283,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275319,7 +275319,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275355,7 +275355,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275391,7 +275391,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275427,7 +275427,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275463,7 +275463,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275499,7 +275499,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275535,7 +275535,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275571,7 +275571,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275607,7 +275607,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275643,7 +275643,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275679,7 +275679,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275715,7 +275715,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275751,7 +275751,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275787,7 +275787,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275823,7 +275823,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275859,7 +275859,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275895,7 +275895,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275931,7 +275931,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -275967,7 +275967,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -276003,7 +276003,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -276039,7 +276039,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -276075,7 +276075,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "Lien",
         "New this week"
@@ -354221,7 +354221,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "LLC / corp owner",
         "New this week",
@@ -354258,7 +354258,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "LLC / corp owner",
         "New this week",
@@ -358728,7 +358728,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -358764,7 +358764,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -358800,7 +358800,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -358836,7 +358836,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -358872,7 +358872,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -358908,7 +358908,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -358944,7 +358944,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -358980,7 +358980,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -359016,7 +359016,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "LLC / corp owner",
         "New this week",
@@ -359053,7 +359053,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -359089,7 +359089,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-07",
       "flags": [
         "New this week",
         "Released / resolved"
