@@ -1,9 +1,9 @@
 {
   "accept_method": "javascript click",
-  "submit": "#submit-RecordDate",
+  "submit": "a[id$='-RecordDate']",
   "strategy": "searchCriteriaRecordDate",
   "url": "https://deeds.dekalbcountyga.gov/LandmarkWeb/search/index?theme=.blue&section=searchCriteriaRecordDate&quickSearchSelection=",
   "date_from": "#beginDate-RecordDate",
   "date_to": "#endDate-RecordDate",
-  "learned_at": "2026-12-16T12:15:55.396385+00:00"
+  "learned_at": "2026-12-17T12:16:15.548833+00:00"
 }
