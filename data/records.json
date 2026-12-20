@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-19T07:17:57.679727-05:00",
+  "fetched_at": "2026-12-20T07:17:28.483262-05:00",
   "source": "DeKalb County GA Public Records",
   "date_range": {
-    "start": "2026-12-16",
-    "end": "2026-12-19"
+    "start": "2026-12-17",
+    "end": "2026-12-20"
   },
   "run_window": {
-    "start": "2026-12-16",
-    "end": "2026-12-19"
+    "start": "2026-12-17",
+    "end": "2026-12-20"
   },
   "archive_range": {
     "start": "2026-09-08",
@@ -17,7 +17,7 @@
     "start": "2026-08-14",
     "end": "2027-02-12"
   },
-  "new_this_run": 66,
+  "new_this_run": 0,
   "archive_total": 12507,
   "dashboard_days": 120,
   "total": 12507,
@@ -35,7 +35,7 @@
     },
     "landmarkweb": {
       "ok": true,
-      "count": 376,
+      "count": 130,
       "error": ""
     },
     "legal_notices": {
@@ -275,7 +275,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "Tax delinquent",
@@ -314,7 +314,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "Tax delinquent",
@@ -929,7 +929,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -966,7 +966,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -1039,7 +1039,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -2246,7 +2246,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -2283,7 +2283,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -2320,7 +2320,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -2357,7 +2357,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -2394,7 +2394,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -2430,7 +2430,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -16394,7 +16394,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "LLC / corp owner",
@@ -28668,7 +28668,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -28740,7 +28740,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -28776,7 +28776,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -28812,7 +28812,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -28848,7 +28848,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -28920,7 +28920,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -28956,7 +28956,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -28993,7 +28993,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29029,7 +29029,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29065,7 +29065,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29101,7 +29101,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29137,7 +29137,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -29174,7 +29174,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29210,7 +29210,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29246,7 +29246,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29282,7 +29282,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29318,7 +29318,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -29355,7 +29355,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29391,7 +29391,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29427,7 +29427,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29463,7 +29463,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -29500,7 +29500,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29536,7 +29536,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -29573,7 +29573,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29609,7 +29609,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29645,7 +29645,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29681,7 +29681,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29717,7 +29717,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -29754,7 +29754,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -29790,7 +29790,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -29827,7 +29827,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -29864,7 +29864,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -29901,7 +29901,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -29938,7 +29938,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -29975,7 +29975,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30012,7 +30012,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30048,7 +30048,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30085,7 +30085,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30121,7 +30121,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30157,7 +30157,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30193,7 +30193,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30230,7 +30230,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30267,7 +30267,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30304,7 +30304,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30341,7 +30341,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30377,7 +30377,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30414,7 +30414,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30450,7 +30450,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30487,7 +30487,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30523,7 +30523,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30596,7 +30596,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30632,7 +30632,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30669,7 +30669,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30706,7 +30706,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30743,7 +30743,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30780,7 +30780,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30816,7 +30816,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30890,7 +30890,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30926,7 +30926,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -30963,7 +30963,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -30999,7 +30999,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -31036,7 +31036,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31072,7 +31072,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31108,7 +31108,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31144,7 +31144,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31180,7 +31180,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31216,7 +31216,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31252,7 +31252,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31288,7 +31288,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -31325,7 +31325,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31361,7 +31361,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -31398,7 +31398,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31434,7 +31434,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31470,7 +31470,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -31507,7 +31507,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -31580,7 +31580,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -31617,7 +31617,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31653,7 +31653,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31689,7 +31689,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31725,7 +31725,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -31762,7 +31762,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31798,7 +31798,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31834,7 +31834,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31906,7 +31906,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -31943,7 +31943,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -31979,7 +31979,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32015,7 +32015,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32052,7 +32052,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32088,7 +32088,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32124,7 +32124,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32160,7 +32160,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32197,7 +32197,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32234,7 +32234,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32271,7 +32271,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32307,7 +32307,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32343,7 +32343,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32379,7 +32379,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32415,7 +32415,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32452,7 +32452,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32488,7 +32488,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32525,7 +32525,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32562,7 +32562,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32598,7 +32598,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32634,7 +32634,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32670,7 +32670,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32706,7 +32706,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32742,7 +32742,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32779,7 +32779,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32815,7 +32815,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -32851,7 +32851,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32888,7 +32888,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32925,7 +32925,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32962,7 +32962,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -32999,7 +32999,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33035,7 +33035,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -33072,7 +33072,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33108,7 +33108,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -33145,7 +33145,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33181,7 +33181,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33217,7 +33217,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33253,7 +33253,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33289,7 +33289,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33325,7 +33325,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -33362,7 +33362,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33398,7 +33398,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33434,7 +33434,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33470,7 +33470,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33506,7 +33506,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33542,7 +33542,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33578,7 +33578,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -33651,7 +33651,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33687,7 +33687,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -33724,7 +33724,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -33797,7 +33797,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33833,7 +33833,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33869,7 +33869,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33905,7 +33905,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33941,7 +33941,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -33977,7 +33977,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34013,7 +34013,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34049,7 +34049,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34085,7 +34085,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34121,7 +34121,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34157,7 +34157,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34194,7 +34194,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34231,7 +34231,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34267,7 +34267,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34303,7 +34303,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34340,7 +34340,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34377,7 +34377,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34413,7 +34413,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34450,7 +34450,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34486,7 +34486,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34522,7 +34522,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34558,7 +34558,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34594,7 +34594,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34630,7 +34630,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34666,7 +34666,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34702,7 +34702,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34739,7 +34739,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34776,7 +34776,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34812,7 +34812,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34848,7 +34848,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34885,7 +34885,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -34921,7 +34921,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34958,7 +34958,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -34995,7 +34995,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35031,7 +35031,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35067,7 +35067,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35103,7 +35103,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -35140,7 +35140,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35176,7 +35176,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35212,7 +35212,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35248,7 +35248,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35284,7 +35284,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35320,7 +35320,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35356,7 +35356,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -35393,7 +35393,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35429,7 +35429,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35465,7 +35465,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35537,7 +35537,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -35574,7 +35574,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35610,7 +35610,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -35647,7 +35647,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35683,7 +35683,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35719,7 +35719,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35755,7 +35755,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35791,7 +35791,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35827,7 +35827,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -35864,7 +35864,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35900,7 +35900,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -35936,7 +35936,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36008,7 +36008,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36080,7 +36080,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36116,7 +36116,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -36153,7 +36153,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36189,7 +36189,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36225,7 +36225,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -36262,7 +36262,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36298,7 +36298,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36334,7 +36334,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36370,7 +36370,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36406,7 +36406,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -36443,7 +36443,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36479,7 +36479,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36515,7 +36515,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -36552,7 +36552,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -36589,7 +36589,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -36626,7 +36626,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36662,7 +36662,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -36699,7 +36699,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36735,7 +36735,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -36772,7 +36772,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36808,7 +36808,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36844,7 +36844,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -36881,7 +36881,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36917,7 +36917,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36953,7 +36953,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -36989,7 +36989,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37025,7 +37025,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37061,7 +37061,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37097,7 +37097,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37133,7 +37133,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -37170,7 +37170,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37206,7 +37206,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -37243,7 +37243,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37279,7 +37279,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -37316,7 +37316,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -37353,7 +37353,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37389,7 +37389,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37425,7 +37425,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37461,7 +37461,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -37498,7 +37498,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37534,7 +37534,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37570,7 +37570,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37606,7 +37606,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37642,7 +37642,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37678,7 +37678,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37714,7 +37714,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37750,7 +37750,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -37787,7 +37787,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -37824,7 +37824,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37860,7 +37860,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -37897,7 +37897,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -37970,7 +37970,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38006,7 +38006,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38042,7 +38042,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38078,7 +38078,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38114,7 +38114,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -38151,7 +38151,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -38188,7 +38188,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38224,7 +38224,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38260,7 +38260,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -38297,7 +38297,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38333,7 +38333,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38369,7 +38369,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38405,7 +38405,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38441,7 +38441,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38477,7 +38477,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38513,7 +38513,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38549,7 +38549,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38585,7 +38585,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38621,7 +38621,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38657,7 +38657,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38693,7 +38693,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38729,7 +38729,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38765,7 +38765,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -38802,7 +38802,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -38839,7 +38839,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38875,7 +38875,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38911,7 +38911,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38947,7 +38947,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -38983,7 +38983,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39019,7 +39019,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39055,7 +39055,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -39092,7 +39092,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39128,7 +39128,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39164,7 +39164,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39200,7 +39200,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39236,7 +39236,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39272,7 +39272,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39308,7 +39308,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -39345,7 +39345,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -39382,7 +39382,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39418,7 +39418,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39454,7 +39454,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -39491,7 +39491,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39527,7 +39527,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -39600,7 +39600,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39636,7 +39636,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39672,7 +39672,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -39709,7 +39709,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -39746,7 +39746,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39782,7 +39782,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39818,7 +39818,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39854,7 +39854,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39890,7 +39890,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -39926,7 +39926,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -39963,7 +39963,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -40000,7 +40000,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40036,7 +40036,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40072,7 +40072,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40108,7 +40108,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40144,7 +40144,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40180,7 +40180,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -40217,7 +40217,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40253,7 +40253,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -40290,7 +40290,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40326,7 +40326,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40362,7 +40362,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -40399,7 +40399,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -40436,7 +40436,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40472,7 +40472,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -40545,7 +40545,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -40582,7 +40582,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40618,7 +40618,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40654,7 +40654,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40690,7 +40690,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40726,7 +40726,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40762,7 +40762,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40798,7 +40798,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40834,7 +40834,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40870,7 +40870,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40906,7 +40906,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40942,7 +40942,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -40978,7 +40978,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41014,7 +41014,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41050,7 +41050,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41087,7 +41087,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41159,7 +41159,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41196,7 +41196,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41233,7 +41233,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41269,7 +41269,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41305,7 +41305,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41341,7 +41341,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41378,7 +41378,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41414,7 +41414,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41450,7 +41450,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41487,7 +41487,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41524,7 +41524,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41561,7 +41561,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41597,7 +41597,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41634,7 +41634,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41670,7 +41670,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41706,7 +41706,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41742,7 +41742,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41779,7 +41779,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41815,7 +41815,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41851,7 +41851,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41888,7 +41888,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41925,7 +41925,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -41962,7 +41962,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -41998,7 +41998,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42034,7 +42034,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42070,7 +42070,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42106,7 +42106,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42142,7 +42142,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42214,7 +42214,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42250,7 +42250,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42286,7 +42286,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42322,7 +42322,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42358,7 +42358,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -42395,7 +42395,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42431,7 +42431,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42467,7 +42467,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42503,7 +42503,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42539,7 +42539,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42575,7 +42575,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42611,7 +42611,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42647,7 +42647,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -42684,7 +42684,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -42721,7 +42721,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42757,7 +42757,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -42793,7 +42793,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -42830,7 +42830,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -42867,7 +42867,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -42904,7 +42904,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -42941,7 +42941,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -42978,7 +42978,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43014,7 +43014,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -43051,7 +43051,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -43088,7 +43088,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -43125,7 +43125,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43161,7 +43161,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43197,7 +43197,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43233,7 +43233,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43269,7 +43269,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -43306,7 +43306,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -43343,7 +43343,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43379,7 +43379,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43415,7 +43415,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43451,7 +43451,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43487,7 +43487,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43523,7 +43523,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43559,7 +43559,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -43632,7 +43632,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43668,7 +43668,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -43705,7 +43705,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43741,7 +43741,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43777,7 +43777,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -43814,7 +43814,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43850,7 +43850,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43886,7 +43886,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43922,7 +43922,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43958,7 +43958,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -43994,7 +43994,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44030,7 +44030,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44066,7 +44066,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44102,7 +44102,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44138,7 +44138,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44174,7 +44174,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44210,7 +44210,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -44247,7 +44247,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44283,7 +44283,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44319,7 +44319,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44355,7 +44355,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44391,7 +44391,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44427,7 +44427,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -44464,7 +44464,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44500,7 +44500,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -44537,7 +44537,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -44610,7 +44610,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44646,7 +44646,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44682,7 +44682,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44718,7 +44718,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44754,7 +44754,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44790,7 +44790,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44826,7 +44826,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44862,7 +44862,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -44898,7 +44898,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -44971,7 +44971,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -45008,7 +45008,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45044,7 +45044,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -45081,7 +45081,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -45118,7 +45118,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -45155,7 +45155,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45191,7 +45191,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -45228,7 +45228,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45264,7 +45264,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -45301,7 +45301,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45337,7 +45337,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45373,7 +45373,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45409,7 +45409,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45445,7 +45445,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45481,7 +45481,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45517,7 +45517,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45553,7 +45553,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45589,7 +45589,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45625,7 +45625,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45661,7 +45661,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45697,7 +45697,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45733,7 +45733,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -45770,7 +45770,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -45807,7 +45807,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45843,7 +45843,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -45880,7 +45880,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45916,7 +45916,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45952,7 +45952,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -45988,7 +45988,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46024,7 +46024,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -46061,7 +46061,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -46098,7 +46098,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46134,7 +46134,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46170,7 +46170,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46206,7 +46206,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46242,7 +46242,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46278,7 +46278,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46314,7 +46314,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -46351,7 +46351,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46387,7 +46387,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -46424,7 +46424,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46460,7 +46460,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46496,7 +46496,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46569,7 +46569,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -46606,7 +46606,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -46643,7 +46643,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46679,7 +46679,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46715,7 +46715,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -46752,7 +46752,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -46789,7 +46789,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46825,7 +46825,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -46862,7 +46862,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46898,7 +46898,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -46935,7 +46935,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -46971,7 +46971,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47007,7 +47007,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47043,7 +47043,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47079,7 +47079,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47115,7 +47115,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -47152,7 +47152,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -47189,7 +47189,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47225,7 +47225,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -47262,7 +47262,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47298,7 +47298,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47334,7 +47334,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47370,7 +47370,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -47407,7 +47407,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47443,7 +47443,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47479,7 +47479,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47515,7 +47515,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47551,7 +47551,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47587,7 +47587,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -47624,7 +47624,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47660,7 +47660,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -47697,7 +47697,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47733,7 +47733,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -47770,7 +47770,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47806,7 +47806,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47842,7 +47842,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47878,7 +47878,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47914,7 +47914,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -47951,7 +47951,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -47987,7 +47987,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48023,7 +48023,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -48060,7 +48060,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -48097,7 +48097,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48133,7 +48133,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48169,7 +48169,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48205,7 +48205,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48241,7 +48241,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -48278,7 +48278,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48350,7 +48350,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48386,7 +48386,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48459,7 +48459,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48495,7 +48495,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -48532,7 +48532,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -48569,7 +48569,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48641,7 +48641,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48677,7 +48677,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48713,7 +48713,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48749,7 +48749,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -48786,7 +48786,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48822,7 +48822,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48858,7 +48858,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48894,7 +48894,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -48930,7 +48930,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -48967,7 +48967,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49003,7 +49003,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49039,7 +49039,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49075,7 +49075,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49111,7 +49111,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49147,7 +49147,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49183,7 +49183,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49219,7 +49219,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -49256,7 +49256,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49292,7 +49292,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49328,7 +49328,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49364,7 +49364,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -49401,7 +49401,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49437,7 +49437,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49473,7 +49473,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49509,7 +49509,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49545,7 +49545,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -49581,7 +49581,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -49617,7 +49617,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lis pendens",
         "LLC / corp owner",
@@ -49654,7 +49654,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Probate / estate",
         "New this week"
@@ -49690,7 +49690,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Probate / estate",
         "New this week"
@@ -49726,7 +49726,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Probate / estate",
         "New this week"
@@ -49762,7 +49762,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lis pendens",
         "LLC / corp owner",
@@ -49799,7 +49799,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Probate / estate",
         "LLC / corp owner",
@@ -75780,7 +75780,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "Lien",
@@ -75818,7 +75818,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Probate / estate",
         "New this week"
@@ -75854,7 +75854,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Probate / estate",
         "New this week"
@@ -75890,7 +75890,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "Lien",
@@ -75928,7 +75928,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Probate / estate",
         "New this week"
@@ -76360,7 +76360,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure"
       ],
@@ -76395,7 +76395,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "Unknown heirs / unsettled estate"
@@ -76431,7 +76431,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure"
       ],
@@ -76466,7 +76466,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure"
       ],
@@ -76501,7 +76501,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure"
       ],
@@ -110571,7 +110571,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Mechanic lien",
         "New this week"
@@ -110607,7 +110607,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Mechanic lien",
         "LLC / corp owner",
@@ -110644,7 +110644,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax lien",
         "New this week"
@@ -110680,7 +110680,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax lien",
         "New this week"
@@ -110716,7 +110716,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax lien",
         "New this week"
@@ -110752,7 +110752,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax lien",
         "New this week"
@@ -110788,7 +110788,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax lien",
         "New this week"
@@ -110824,7 +110824,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax lien",
         "New this week"
@@ -110860,7 +110860,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax lien",
         "New this week"
@@ -110896,7 +110896,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Mechanic lien",
         "New this week"
@@ -110932,7 +110932,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Tax lien",
         "New this week"
@@ -110968,7 +110968,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Mechanic lien",
         "LLC / corp owner",
@@ -111005,7 +111005,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Mechanic lien",
         "New this week"
@@ -111041,7 +111041,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Mechanic lien",
         "LLC / corp owner",
@@ -185648,7 +185648,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "LLC / corp owner",
@@ -185685,7 +185685,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Mechanic lien",
         "LLC / corp owner",
@@ -185722,7 +185722,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Mechanic lien",
         "LLC / corp owner",
@@ -185759,7 +185759,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -185795,7 +185795,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -185831,7 +185831,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -185867,7 +185867,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -185903,7 +185903,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -185939,7 +185939,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -185975,7 +185975,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -186011,7 +186011,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -186047,7 +186047,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -186083,7 +186083,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -186119,7 +186119,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -186155,7 +186155,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "LLC / corp owner",
@@ -186192,7 +186192,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -186228,7 +186228,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Mechanic lien",
         "New this week"
@@ -186264,7 +186264,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "LLC / corp owner",
@@ -186301,7 +186301,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "LLC / corp owner",
@@ -186338,7 +186338,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "LLC / corp owner",
@@ -186375,7 +186375,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -186411,7 +186411,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -186447,7 +186447,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -186483,7 +186483,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Judgment lien",
         "New this week"
@@ -310896,7 +310896,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -310932,7 +310932,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -310968,7 +310968,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311004,7 +311004,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311040,7 +311040,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311076,7 +311076,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311112,7 +311112,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311148,7 +311148,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311184,7 +311184,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311220,7 +311220,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311256,7 +311256,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311292,7 +311292,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311328,7 +311328,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311364,7 +311364,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311400,7 +311400,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311436,7 +311436,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311472,7 +311472,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311508,7 +311508,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311544,7 +311544,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311580,7 +311580,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311616,7 +311616,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311652,7 +311652,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311688,7 +311688,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311724,7 +311724,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311760,7 +311760,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311796,7 +311796,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311832,7 +311832,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311868,7 +311868,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311904,7 +311904,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311940,7 +311940,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -311976,7 +311976,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -312012,7 +312012,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -312048,7 +312048,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -312084,7 +312084,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -312120,7 +312120,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -312156,7 +312156,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -312192,7 +312192,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -312228,7 +312228,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -312264,7 +312264,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Lien",
         "New this week"
@@ -392523,7 +392523,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week"
@@ -392559,7 +392559,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week"
@@ -392595,7 +392595,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week"
@@ -392631,7 +392631,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week"
@@ -402470,7 +402470,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week",
@@ -402507,7 +402507,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -402543,7 +402543,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week",
@@ -402580,7 +402580,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -402616,7 +402616,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week",
@@ -402653,7 +402653,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week",
@@ -402690,7 +402690,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week",
@@ -402727,7 +402727,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week",
@@ -409004,7 +409004,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409040,7 +409040,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409076,7 +409076,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409112,7 +409112,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409148,7 +409148,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409184,7 +409184,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409220,7 +409220,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409256,7 +409256,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409292,7 +409292,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409328,7 +409328,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409364,7 +409364,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409400,7 +409400,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409436,7 +409436,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409472,7 +409472,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409508,7 +409508,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409544,7 +409544,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409580,7 +409580,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409616,7 +409616,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409652,7 +409652,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409688,7 +409688,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409724,7 +409724,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409760,7 +409760,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409796,7 +409796,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409832,7 +409832,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409868,7 +409868,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week",
         "Released / resolved"
@@ -409904,7 +409904,7 @@
       "status": "released",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "LLC / corp owner",
         "New this week",
