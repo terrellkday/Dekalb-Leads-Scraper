@@ -198,45 +198,6 @@
     "first_seen": "2026-09-29"
   },
   {
-    "doc_num": "26-R30256943-APR",
-    "doc_type": "Tax Sale / FiFa (DEK)",
-    "filed": "2027-02-12",
-    "cat": "TAX",
-    "cat_label": "Tax Delinquent / Tax Sale",
-    "owner": "CROSS COUNTRY HOLDINGS",
-    "grantee": "DeKalb County Tax Commissioner",
-    "amount": 3379.64,
-    "legal": "Delinquent tax years 2024-2025. Lien book 3018 page 0189",
-    "parcel_id": "18 044 09 052",
-    "prop_address": "524 RIDGECREEK DR",
-    "prop_city": "",
-    "prop_state": "GA",
-    "prop_zip": "",
-    "mail_address": "",
-    "mail_city": "",
-    "mail_state": "",
-    "mail_zip": "",
-    "owner_occupied": null,
-    "clerk_url": "https://dekalbtax.org/tax-sale-listing",
-    "source": "DeKalb Tax Commissioner (tax sale listing)",
-    "foreclosure_sale_date": "2027-04-06",
-    "notice_number": "26-R30256943-APR",
-    "status": "active",
-    "match_confidence": 0.0,
-    "match_method": "none",
-    "last_verified": "2026-12-20",
-    "flags": [
-      "Pre-foreclosure",
-      "Tax delinquent",
-      "Tax sale",
-      "LLC / corp owner",
-      "Multiple distress signals"
-    ],
-    "score": 95,
-    "county": "DeKalb",
-    "first_seen": "2026-12-12"
-  },
-  {
     "doc_num": "2026122867",
     "doc_type": "FORECLOSURE",
     "filed": "2026-12-17",
@@ -878,7 +839,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -915,7 +876,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -988,7 +949,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -2195,7 +2156,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -2232,7 +2193,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -2269,7 +2230,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -2306,7 +2267,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -2343,7 +2304,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -2379,7 +2340,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -28591,6 +28552,43 @@
     "first_seen": "2026-09-22"
   },
   {
+    "doc_num": "26-R30256943-APR",
+    "doc_type": "Tax Sale / FiFa (DEK)",
+    "filed": "2027-02-12",
+    "cat": "TAX",
+    "cat_label": "Tax Delinquent / Tax Sale",
+    "owner": "CROSS COUNTRY HOLDINGS",
+    "grantee": "DeKalb County Tax Commissioner",
+    "amount": 3379.64,
+    "legal": "Delinquent tax years 2024-2025. Lien book 3018 page 0189",
+    "parcel_id": "18 044 09 052",
+    "prop_address": "524 RIDGECREEK DR",
+    "prop_city": "",
+    "prop_state": "GA",
+    "prop_zip": "",
+    "mail_address": "",
+    "mail_city": "",
+    "mail_state": "",
+    "mail_zip": "",
+    "owner_occupied": null,
+    "clerk_url": "https://dekalbtax.org/tax-sale-listing",
+    "source": "DeKalb Tax Commissioner (tax sale listing)",
+    "foreclosure_sale_date": "2027-04-06",
+    "notice_number": "26-R30256943-APR",
+    "status": "active",
+    "match_confidence": 0.0,
+    "match_method": "none",
+    "last_verified": "2026-12-21",
+    "flags": [
+      "Tax delinquent",
+      "Tax sale",
+      "LLC / corp owner"
+    ],
+    "score": 65,
+    "county": "DeKalb",
+    "first_seen": "2026-12-12"
+  },
+  {
     "doc_num": "26-R30284909-APR",
     "doc_type": "Tax Sale / FiFa (DEK)",
     "filed": "2027-02-12",
@@ -28617,7 +28615,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -28689,7 +28687,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -28725,7 +28723,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -28761,7 +28759,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -28797,7 +28795,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -28869,7 +28867,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -28905,7 +28903,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -28942,7 +28940,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -28978,7 +28976,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29014,7 +29012,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29050,7 +29048,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29086,7 +29084,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29123,7 +29121,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29159,7 +29157,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29195,7 +29193,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29231,7 +29229,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29267,7 +29265,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29304,7 +29302,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29340,7 +29338,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29376,7 +29374,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29412,7 +29410,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29449,7 +29447,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29485,7 +29483,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29522,7 +29520,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29558,7 +29556,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29594,7 +29592,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29630,7 +29628,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29666,7 +29664,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29703,7 +29701,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -29739,7 +29737,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29776,7 +29774,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29813,7 +29811,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29850,7 +29848,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29887,7 +29885,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29924,7 +29922,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -29961,7 +29959,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30034,7 +30032,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30070,7 +30068,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30106,7 +30104,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30142,7 +30140,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30179,7 +30177,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30216,7 +30214,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30253,7 +30251,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30290,7 +30288,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30326,7 +30324,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30363,7 +30361,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30399,7 +30397,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30436,7 +30434,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30472,7 +30470,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30545,7 +30543,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30581,7 +30579,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30618,7 +30616,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30692,7 +30690,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30729,7 +30727,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30765,7 +30763,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30839,7 +30837,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30875,7 +30873,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30912,7 +30910,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -30948,7 +30946,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -30985,7 +30983,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31021,7 +31019,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31057,7 +31055,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31093,7 +31091,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31129,7 +31127,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31146,7 +31144,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "WILLINGHAM REVOCABLE LIVING TRUST WILLINGHAM ANITRA LAKEECH AS TRUSTEE",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 9691.27,
+    "amount": 4084.86,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0261",
     "parcel_id": "15 147 05 054",
     "prop_address": "2109 GARDEN PL",
@@ -31165,7 +31163,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31201,7 +31199,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31237,7 +31235,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -31274,7 +31272,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31310,7 +31308,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -31347,7 +31345,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31383,7 +31381,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31419,7 +31417,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -31456,7 +31454,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -31529,7 +31527,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -31566,7 +31564,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31602,7 +31600,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31638,7 +31636,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31674,7 +31672,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -31711,7 +31709,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31747,7 +31745,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31783,7 +31781,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31855,7 +31853,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -31892,7 +31890,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31928,7 +31926,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -31964,7 +31962,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32001,7 +31999,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32037,7 +32035,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32073,7 +32071,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32109,7 +32107,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32146,7 +32144,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32183,7 +32181,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32220,7 +32218,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32256,7 +32254,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32292,7 +32290,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32328,7 +32326,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32364,7 +32362,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32401,7 +32399,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32437,7 +32435,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32455,7 +32453,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "RAFFLES CV LLC",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 1452.59,
+    "amount": 1461.81,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0335",
     "parcel_id": "15 184 15 011",
     "prop_address": "1609 STANFORD WAY",
@@ -32474,7 +32472,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32511,7 +32509,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32547,7 +32545,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32583,7 +32581,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32619,7 +32617,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32655,7 +32653,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32672,7 +32670,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "RAFFLES CV LLC",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 1412.88,
+    "amount": 1421.84,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0380",
     "parcel_id": "15 188 13 001",
     "prop_address": "3578 BARRINGTON PL",
@@ -32691,7 +32689,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32728,7 +32726,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32764,7 +32762,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32800,7 +32798,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32837,7 +32835,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32874,7 +32872,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32911,7 +32909,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -32948,7 +32946,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -32965,7 +32963,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "RAFFLES CV LLC",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 1319.44,
+    "amount": 1327.62,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0398",
     "parcel_id": "15 199 04 152",
     "prop_address": "3243 PINEHILL DR",
@@ -32984,7 +32982,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -33021,7 +33019,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33057,7 +33055,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -33094,7 +33092,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33111,7 +33109,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "SCHOENDORF CAROLYN ALYSSA",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 10555.74,
+    "amount": 10566.47,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0347",
     "parcel_id": "15 205 02 051",
     "prop_address": "15 LAKEVIEW DR",
@@ -33130,7 +33128,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33166,7 +33164,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33183,7 +33181,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "ROBINOWITZ NATANYA COLLINS MICHAEL",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 9987.86,
+    "amount": 9999.37,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0349",
     "parcel_id": "15 206 01 046",
     "prop_address": "1892 HOSEA L WILLIAMS DR NE",
@@ -33202,7 +33200,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33238,7 +33236,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33274,7 +33272,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -33311,7 +33309,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33347,7 +33345,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33383,7 +33381,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33419,7 +33417,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33436,7 +33434,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "MACFARLANE ANNA KOCHUT MACFARLANE IAN M",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 7762.21,
+    "amount": 7774.88,
     "legal": "Delinquent tax years 2023-2023. Lien book 3017 page 0374",
     "parcel_id": "15 209 03 042",
     "prop_address": "112 FLORA AVE",
@@ -33455,7 +33453,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33491,7 +33489,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33527,7 +33525,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -33600,7 +33598,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33636,7 +33634,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -33673,7 +33671,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -33746,7 +33744,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33782,7 +33780,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33818,7 +33816,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33854,7 +33852,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33926,7 +33924,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33962,7 +33960,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -33998,7 +33996,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34034,7 +34032,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34070,7 +34068,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34106,7 +34104,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -34143,7 +34141,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -34180,7 +34178,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34216,7 +34214,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34252,7 +34250,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -34289,7 +34287,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -34326,7 +34324,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34362,7 +34360,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -34399,7 +34397,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34435,7 +34433,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34471,7 +34469,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34507,7 +34505,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34543,7 +34541,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34579,7 +34577,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34615,7 +34613,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34651,7 +34649,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -34688,7 +34686,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -34725,7 +34723,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34761,7 +34759,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34778,7 +34776,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "CORDIA GEORGIA 2 LLC",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 1357.78,
+    "amount": 1366.98,
     "legal": "Delinquent tax years 2023-2023. Lien book 3017 page 0473",
     "parcel_id": "16 044 05 030",
     "prop_address": "5477 ROCKY PINE DR",
@@ -34797,7 +34795,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -34834,7 +34832,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34870,7 +34868,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -34907,7 +34905,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -34944,7 +34942,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -34980,7 +34978,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35016,7 +35014,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35052,7 +35050,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -35089,7 +35087,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35125,7 +35123,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35161,7 +35159,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35197,7 +35195,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35233,7 +35231,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35269,7 +35267,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35305,7 +35303,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -35323,7 +35321,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "OGBUEHI MARIZU",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 14909.9,
+    "amount": 14965.22,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0488",
     "parcel_id": "16 062 05 033",
     "prop_address": "5667 REDAN RD",
@@ -35342,7 +35340,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35378,7 +35376,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35414,7 +35412,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35486,7 +35484,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -35523,7 +35521,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35559,7 +35557,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -35596,7 +35594,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35632,7 +35630,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35668,7 +35666,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35704,7 +35702,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35740,7 +35738,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35776,7 +35774,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -35813,7 +35811,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35849,7 +35847,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35885,7 +35883,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -35957,7 +35955,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36029,7 +36027,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36065,7 +36063,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -36102,7 +36100,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36138,7 +36136,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36174,7 +36172,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -36211,7 +36209,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36247,7 +36245,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36283,7 +36281,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36319,7 +36317,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36355,7 +36353,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -36392,7 +36390,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36428,7 +36426,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36464,7 +36462,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -36501,7 +36499,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -36538,7 +36536,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -36575,7 +36573,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36611,7 +36609,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -36648,7 +36646,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36684,7 +36682,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -36721,7 +36719,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36757,7 +36755,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36793,7 +36791,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -36830,7 +36828,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36866,7 +36864,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36902,7 +36900,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36938,7 +36936,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -36974,7 +36972,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37010,7 +37008,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37046,7 +37044,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37082,7 +37080,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -37119,7 +37117,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37155,7 +37153,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -37192,7 +37190,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37228,7 +37226,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -37265,7 +37263,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -37302,7 +37300,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37338,7 +37336,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37374,7 +37372,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37410,7 +37408,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -37447,7 +37445,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37483,7 +37481,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37519,7 +37517,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37555,7 +37553,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37591,7 +37589,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37627,7 +37625,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37663,7 +37661,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37699,7 +37697,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -37736,7 +37734,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -37773,7 +37771,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37809,7 +37807,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -37846,7 +37844,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37919,7 +37917,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37955,7 +37953,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -37991,7 +37989,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38027,7 +38025,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38063,7 +38061,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -38100,7 +38098,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -38137,7 +38135,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38173,7 +38171,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38209,7 +38207,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -38246,7 +38244,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38282,7 +38280,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38318,7 +38316,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38354,7 +38352,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38390,7 +38388,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38426,7 +38424,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38462,7 +38460,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38498,7 +38496,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38534,7 +38532,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38570,7 +38568,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38587,7 +38585,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "LEADERS REALTY",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 4875.82,
+    "amount": 4887.03,
     "legal": "Delinquent tax years 2025-2025. Lien book 3018 page 0098",
     "parcel_id": "18 066 13 004",
     "prop_address": "933 GLYNN OAKS DR",
@@ -38606,7 +38604,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38642,7 +38640,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38678,7 +38676,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38714,7 +38712,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -38751,7 +38749,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -38788,7 +38786,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38824,7 +38822,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38860,7 +38858,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38896,7 +38894,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38932,7 +38930,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -38968,7 +38966,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39004,7 +39002,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -39041,7 +39039,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39077,7 +39075,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39113,7 +39111,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39149,7 +39147,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39185,7 +39183,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39221,7 +39219,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39257,7 +39255,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -39294,7 +39292,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -39331,7 +39329,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39367,7 +39365,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39403,7 +39401,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -39440,7 +39438,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39476,7 +39474,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -39549,7 +39547,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39585,7 +39583,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39621,7 +39619,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -39658,7 +39656,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -39695,7 +39693,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39731,7 +39729,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39767,7 +39765,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39803,7 +39801,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -39875,7 +39873,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -39893,7 +39891,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "NEW WEALTH MGMT LLC",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 10176.71,
+    "amount": 10185.19,
     "legal": "Delinquent tax years 2025-2025. Lien book 3018 page 0176",
     "parcel_id": "18 108 08 021",
     "prop_address": "1476 LAVISTA RD NE",
@@ -39912,7 +39910,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -39985,7 +39983,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40021,7 +40019,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40057,7 +40055,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40093,7 +40091,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40129,7 +40127,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -40166,7 +40164,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40202,7 +40200,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -40239,7 +40237,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40275,7 +40273,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40311,7 +40309,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -40348,7 +40346,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -40385,7 +40383,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40421,7 +40419,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -40494,7 +40492,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -40531,7 +40529,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40567,7 +40565,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40603,7 +40601,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40639,7 +40637,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40675,7 +40673,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40747,7 +40745,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40783,7 +40781,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40819,7 +40817,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40855,7 +40853,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40891,7 +40889,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40927,7 +40925,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40963,7 +40961,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -40999,7 +40997,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41036,7 +41034,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41108,7 +41106,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41145,7 +41143,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41182,7 +41180,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41199,7 +41197,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "CHAPPELL WILLIAM S",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 8678.51,
+    "amount": 8685.59,
     "legal": "Delinquent tax years 2025-2025. Lien book 3018 page 0228",
     "parcel_id": "18 201 02 131",
     "prop_address": "2152 JONATHON LN NE",
@@ -41218,7 +41216,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41254,7 +41252,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41290,7 +41288,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41308,7 +41306,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "KING SANDRA FAYE LASTINGER ELIJAH JAMES",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 2144.96,
+    "amount": 844.95,
     "legal": "Delinquent tax years 2023-2025. Lien book 3018 page 0466",
     "parcel_id": "18 209 16 019",
     "prop_address": "2490 NORTHLAKE CT",
@@ -41327,7 +41325,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41363,7 +41361,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41399,7 +41397,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41436,7 +41434,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41473,7 +41471,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41510,7 +41508,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41546,7 +41544,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41583,7 +41581,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41619,7 +41617,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41655,7 +41653,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41691,7 +41689,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41728,7 +41726,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41764,7 +41762,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41800,7 +41798,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41837,7 +41835,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41874,7 +41872,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -41911,7 +41909,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -41928,7 +41926,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "VOLAS REDD GENA H",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 1907.86,
+    "amount": 1921.02,
     "legal": "Delinquent tax years 2025-2025. Lien book 3018 page 0269",
     "parcel_id": "18 278 03 217",
     "prop_address": "3170 QUINN PL",
@@ -41947,7 +41945,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42019,7 +42017,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42055,7 +42053,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42091,7 +42089,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42163,7 +42161,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42199,7 +42197,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42235,7 +42233,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42271,7 +42269,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42307,7 +42305,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -42344,7 +42342,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42380,7 +42378,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42397,7 +42395,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "CARDWELL WILLIAM DALE CARDWELL ANGELA SAINT",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 758.28,
+    "amount": 763.06,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0117",
     "parcel_id": "06 308 01 112",
     "prop_address": "2609 FLEUR DE LIS PL",
@@ -42416,7 +42414,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42452,7 +42450,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42488,7 +42486,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42524,7 +42522,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42560,7 +42558,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42596,7 +42594,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -42633,7 +42631,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -42670,7 +42668,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42706,7 +42704,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42742,7 +42740,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -42779,7 +42777,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -42816,7 +42814,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -42853,7 +42851,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -42890,7 +42888,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -42927,7 +42925,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -42963,7 +42961,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -43000,7 +42998,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -43037,7 +43035,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -43074,7 +43072,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43110,7 +43108,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43146,7 +43144,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43182,7 +43180,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43218,7 +43216,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -43255,7 +43253,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -43292,7 +43290,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43309,7 +43307,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "HOLMES JOHN A",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 1660.84,
+    "amount": 1666.34,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0177",
     "parcel_id": "15 076 01 036",
     "prop_address": "1973 OAK TERRACE DR",
@@ -43328,7 +43326,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43364,7 +43362,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43400,7 +43398,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43436,7 +43434,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43472,7 +43470,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43508,7 +43506,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -43581,7 +43579,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43617,7 +43615,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -43654,7 +43652,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43690,7 +43688,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43726,7 +43724,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -43763,7 +43761,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43799,7 +43797,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43835,7 +43833,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43871,7 +43869,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43907,7 +43905,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43943,7 +43941,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -43979,7 +43977,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44015,7 +44013,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44051,7 +44049,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44087,7 +44085,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44123,7 +44121,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44159,7 +44157,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -44196,7 +44194,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44232,7 +44230,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44268,7 +44266,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44304,7 +44302,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44321,7 +44319,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "HESTER SYLVESTER",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 4769.54,
+    "amount": 4773.58,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0286",
     "parcel_id": "15 163 04 062",
     "prop_address": "1914 JANET LN",
@@ -44340,7 +44338,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44413,7 +44411,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44449,7 +44447,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -44467,7 +44465,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "RAFFLES CV LLC",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 1012.01,
+    "amount": 1017.63,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0309",
     "parcel_id": "15 171 05 004",
     "prop_address": "656 DANIEL AVE",
@@ -44486,7 +44484,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -44559,7 +44557,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44595,7 +44593,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44631,7 +44629,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44667,7 +44665,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44703,7 +44701,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44739,7 +44737,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44775,7 +44773,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44811,7 +44809,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44847,7 +44845,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -44920,7 +44918,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -44957,7 +44955,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -44993,7 +44991,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -45030,7 +45028,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -45067,7 +45065,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -45104,7 +45102,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45121,7 +45119,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "RAFFLES CV LLC",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 748.06,
+    "amount": 752.04,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0396",
     "parcel_id": "15 198 13 013",
     "prop_address": "3419 PINEHILL DR",
@@ -45140,7 +45138,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -45177,7 +45175,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45213,7 +45211,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -45250,7 +45248,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45286,7 +45284,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45358,7 +45356,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45394,7 +45392,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45430,7 +45428,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45466,7 +45464,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45483,7 +45481,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "BATES EVAN F",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 4701.79,
+    "amount": 4705.64,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0358",
     "parcel_id": "15 208 01 023",
     "prop_address": "30 LESLIE ST NE",
@@ -45502,7 +45500,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45519,7 +45517,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "HELFER FAMILY REVOCABLE TRUST",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 5737.48,
+    "amount": 5742.31,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0362",
     "parcel_id": "15 208 02 035",
     "prop_address": "1355 WYLIE ST",
@@ -45538,7 +45536,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45574,7 +45572,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45610,7 +45608,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45646,7 +45644,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45682,7 +45680,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -45719,7 +45717,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -45756,7 +45754,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45792,7 +45790,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -45829,7 +45827,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45865,7 +45863,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45901,7 +45899,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45937,7 +45935,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -45973,7 +45971,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -46010,7 +46008,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -46047,7 +46045,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46083,7 +46081,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46119,7 +46117,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46155,7 +46153,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46191,7 +46189,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46227,7 +46225,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46263,7 +46261,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -46281,7 +46279,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "BROOKS JOHNATHAN",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 872.16,
+    "amount": 877.82,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0458",
     "parcel_id": "16 029 02 022",
     "prop_address": "5218 GOLF VALLEY WAY",
@@ -46300,7 +46298,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46317,7 +46315,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "1ST DOOR RENOVATIONS GA LLC",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 493.58,
+    "amount": 496.46,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0459",
     "parcel_id": "16 030 01 053",
     "prop_address": "5091 GOLFBROOK DR",
@@ -46336,7 +46334,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -46373,7 +46371,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46390,7 +46388,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "MONTGOMERY STEPHANIE",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 508.56,
+    "amount": 511.52,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0466",
     "parcel_id": "16 035 01 332",
     "prop_address": "5391 WHITNEY CT",
@@ -46409,7 +46407,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46445,7 +46443,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46518,7 +46516,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -46555,7 +46553,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -46592,7 +46590,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46628,7 +46626,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46664,7 +46662,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -46701,7 +46699,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -46738,7 +46736,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46755,7 +46753,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "CORDIA GEORGIA 2 LLC",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 815.78,
+    "amount": 820.98,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0518",
     "parcel_id": "16 102 08 003",
     "prop_address": "6310 PHILLIPS PL",
@@ -46774,7 +46772,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -46847,7 +46845,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -46884,7 +46882,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46920,7 +46918,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46956,7 +46954,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -46992,7 +46990,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47028,7 +47026,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47045,7 +47043,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "CORDIA GEORGIA 2 LLC",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 702.46,
+    "amount": 706.84,
     "legal": "Delinquent tax years 2025-2025. Lien book 3017 page 0545",
     "parcel_id": "16 136 08 014",
     "prop_address": "2450 RANDALL AVE",
@@ -47064,7 +47062,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -47101,7 +47099,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -47138,7 +47136,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47174,7 +47172,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -47211,7 +47209,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47247,7 +47245,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47283,7 +47281,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47319,7 +47317,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -47356,7 +47354,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47428,7 +47426,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47464,7 +47462,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47500,7 +47498,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47536,7 +47534,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -47573,7 +47571,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47609,7 +47607,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -47646,7 +47644,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47682,7 +47680,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -47719,7 +47717,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47755,7 +47753,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47791,7 +47789,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47827,7 +47825,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47863,7 +47861,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -47900,7 +47898,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47936,7 +47934,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -47972,7 +47970,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -48009,7 +48007,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -48046,7 +48044,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48082,7 +48080,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48118,7 +48116,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48154,7 +48152,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48190,7 +48188,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -48227,7 +48225,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48299,7 +48297,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48335,7 +48333,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48408,7 +48406,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48425,7 +48423,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "SILVER OAK APARTMENTS LP",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 904.52,
+    "amount": 910.41,
     "legal": "Delinquent tax years 2025-2025. Lien book 3018 page 0169",
     "parcel_id": "18 142 01 013",
     "prop_address": "1281 BROCKETT RD",
@@ -48444,7 +48442,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -48481,7 +48479,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -48518,7 +48516,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48590,7 +48588,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48626,7 +48624,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48662,7 +48660,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48698,7 +48696,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -48735,7 +48733,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48771,7 +48769,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48807,7 +48805,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48824,7 +48822,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "NURSE MARILYN ANN",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 1000.66,
+    "amount": 1007.2,
     "legal": "Delinquent tax years 2025-2025. Lien book 3018 page 0233",
     "parcel_id": "18 206 08 003",
     "prop_address": "3820 BRIARCLIFF RD NE",
@@ -48843,7 +48841,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48879,7 +48877,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -48916,7 +48914,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48952,7 +48950,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -48988,7 +48986,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49024,7 +49022,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49041,7 +49039,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "GORDON MOSHE GORDON JENNIFER K",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 579.72,
+    "amount": 583.24,
     "legal": "Delinquent tax years 2025-2025. Lien book 3018 page 0258",
     "parcel_id": "18 246 04 009",
     "prop_address": "2628 FLAIR KNOLL DR NE",
@@ -49060,7 +49058,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49096,7 +49094,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49132,7 +49130,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49168,7 +49166,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -49205,7 +49203,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49258,7 +49256,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "BURKE SANDRA E WILLS DREW FLEMING",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 93.08,
+    "amount": 93.14,
     "legal": "Delinquent tax years 2025-2025. Lien book 3018 page 0311",
     "parcel_id": "18 324 11 003",
     "prop_address": "3924 ADMIRAL DR",
@@ -49277,7 +49275,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49313,7 +49311,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale",
@@ -49350,7 +49348,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49422,7 +49420,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49439,7 +49437,7 @@
     "cat_label": "Tax Delinquent / Tax Sale",
     "owner": "KOEHLER ANDREW ALLEN KOEHLER LISA PATTEN",
     "grantee": "DeKalb County Tax Commissioner",
-    "amount": 93.08,
+    "amount": 93.19,
     "legal": "Delinquent tax years 2025-2025. Lien book 3018 page 0314",
     "parcel_id": "18 362 02 005",
     "prop_address": "4814 KINGS DOWN RD",
@@ -49458,7 +49456,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49494,7 +49492,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Tax delinquent",
       "Tax sale"
@@ -49530,7 +49528,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Pre-foreclosure",
       "New this week"
@@ -49566,7 +49564,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lis pendens",
       "LLC / corp owner",
@@ -75703,44 +75701,6 @@
     "first_seen": "2026-09-22"
   },
   {
-    "doc_num": "2026122926",
-    "doc_type": "LIEN",
-    "filed": "2026-12-18",
-    "cat": "LIEN",
-    "cat_label": "Lien",
-    "owner": "WILLIAMS CRYSTAL",
-    "grantee": "AICA ORTHOPEDICS PC FRANCIS ACQUAH MD ...",
-    "amount": null,
-    "legal": "",
-    "parcel_id": "",
-    "prop_address": "",
-    "prop_city": "",
-    "prop_state": "GA",
-    "prop_zip": "",
-    "mail_address": "",
-    "mail_city": "",
-    "mail_state": "",
-    "mail_zip": "",
-    "owner_occupied": null,
-    "clerk_url": "https://deeds.dekalbcountyga.gov/LandmarkWeb",
-    "source": "LandmarkWeb (Clerk of Superior Court)",
-    "foreclosure_sale_date": "",
-    "notice_number": "",
-    "status": "active",
-    "match_confidence": 0.0,
-    "match_method": "none",
-    "last_verified": "2026-12-20",
-    "flags": [
-      "Judgment lien",
-      "Lien",
-      "Multiple distress signals",
-      "New this week"
-    ],
-    "score": 60,
-    "county": "DeKalb",
-    "first_seen": "2026-12-19"
-  },
-  {
     "doc_num": "2026122959",
     "doc_type": "CERTIFICATE OF DEATH RECORD",
     "filed": "2026-12-18",
@@ -75767,7 +75727,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Probate / estate",
       "New this week"
@@ -75803,7 +75763,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Probate / estate",
       "New this week"
@@ -76309,7 +76269,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Pre-foreclosure"
     ],
@@ -76344,7 +76304,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Pre-foreclosure",
       "Unknown heirs / unsettled estate"
@@ -76380,7 +76340,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Pre-foreclosure"
     ],
@@ -76415,7 +76375,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Pre-foreclosure"
     ],
@@ -76450,7 +76410,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Pre-foreclosure"
     ],
@@ -110520,7 +110480,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Mechanic lien",
       "New this week"
@@ -110556,7 +110516,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Mechanic lien",
       "LLC / corp owner",
@@ -185597,7 +185557,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "LLC / corp owner",
@@ -310819,6 +310779,42 @@
     "first_seen": "2026-09-22"
   },
   {
+    "doc_num": "2026122926",
+    "doc_type": "LIEN",
+    "filed": "2026-12-18",
+    "cat": "LIEN",
+    "cat_label": "Lien",
+    "owner": "WILLIAMS CRYSTAL",
+    "grantee": "AICA ORTHOPEDICS PC FRANCIS ACQUAH MD ...",
+    "amount": null,
+    "legal": "",
+    "parcel_id": "",
+    "prop_address": "",
+    "prop_city": "",
+    "prop_state": "GA",
+    "prop_zip": "",
+    "mail_address": "",
+    "mail_city": "",
+    "mail_state": "",
+    "mail_zip": "",
+    "owner_occupied": null,
+    "clerk_url": "https://deeds.dekalbcountyga.gov/LandmarkWeb",
+    "source": "LandmarkWeb (Clerk of Superior Court)",
+    "foreclosure_sale_date": "",
+    "notice_number": "",
+    "status": "active",
+    "match_confidence": 0.0,
+    "match_method": "none",
+    "last_verified": "2026-12-21",
+    "flags": [
+      "Lien",
+      "New this week"
+    ],
+    "score": 45,
+    "county": "DeKalb",
+    "first_seen": "2026-12-19"
+  },
+  {
     "doc_num": "2026122902",
     "doc_type": "LIEN",
     "filed": "2026-12-18",
@@ -310845,7 +310841,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -310881,7 +310877,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -310917,7 +310913,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -310953,7 +310949,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -310989,7 +310985,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311025,7 +311021,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311061,7 +311057,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311097,7 +311093,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311133,7 +311129,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311169,7 +311165,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311205,7 +311201,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311241,7 +311237,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311277,7 +311273,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311313,7 +311309,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311349,7 +311345,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -311385,7 +311381,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "Lien",
       "New this week"
@@ -392472,7 +392468,7 @@
     "status": "active",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "LLC / corp owner",
       "New this week"
@@ -402419,7 +402415,7 @@
     "status": "released",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "LLC / corp owner",
       "New this week",
@@ -408953,7 +408949,7 @@
     "status": "released",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "New this week",
       "Released / resolved"
@@ -408989,7 +408985,7 @@
     "status": "released",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "New this week",
       "Released / resolved"
@@ -409025,7 +409021,7 @@
     "status": "released",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "New this week",
       "Released / resolved"
@@ -409061,7 +409057,7 @@
     "status": "released",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "New this week",
       "Released / resolved"
@@ -409097,7 +409093,7 @@
     "status": "released",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "New this week",
       "Released / resolved"
@@ -409133,7 +409129,7 @@
     "status": "released",
     "match_confidence": 0.0,
     "match_method": "none",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "flags": [
       "New this week",
       "Released / resolved"
